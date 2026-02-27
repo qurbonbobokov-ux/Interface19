@@ -1,0 +1,14 @@
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/bin/Debug/net10.0/Interface
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/bin/Debug/net10.0/Interface.deps.json
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/bin/Debug/net10.0/Interface.runtimeconfig.json
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/bin/Debug/net10.0/Interface.dll
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/bin/Debug/net10.0/Interface.pdb
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.AssemblyInfoInputs.cache
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.AssemblyInfo.cs
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.dll
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/refint/Interface.dll
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.pdb
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/Interface.genruntimeconfig.cache
+/Users/user/Desktop/C# Cource/Day19/Hometask/Interface/obj/Debug/net10.0/ref/Interface.dll
